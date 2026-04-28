@@ -7,12 +7,12 @@ let package = Package(
     products: [
         .library(
             name: "EkhooDevice",
-            targets: ["Device"]
+            targets: ["EkhooDevice"]
         )
     ],
     targets: [
         .target(
-            name: "Device",
+            name: "EkhooDevice",
             path: "Source"
         )
     ],
