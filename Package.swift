@@ -2,11 +2,11 @@
 import PackageDescription
 
 let package = Package(
-    name: "Device",
+    name: "EkhooDevice",
     platforms: [.iOS(.v9), .macOS(.v10_10)],
     products: [
         .library(
-            name: "Device",
+            name: "EkhooDevice",
             targets: ["Device"]
         )
     ],
